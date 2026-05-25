@@ -14,9 +14,9 @@ frontend/dist/
 frontend/build/
 
 # Ebooks et couvertures
-storage/ebooks/*
+storage/livres/*
 storage/covers/*
 
 # Mais on garde les dossiers dans Git
-!storage/ebooks/.gitkeep
+!storage/livres/.gitkeep
 !storage/covers/.gitkeep
