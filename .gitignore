@@ -1,0 +1,22 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Variables secrètes
+.env
+
+# Java / Spring Boot
+backend/target/
+
+# React / Node
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Ebooks et couvertures
+storage/ebooks/*
+storage/covers/*
+
+# Mais on garde les dossiers dans Git
+!storage/ebooks/.gitkeep
+!storage/covers/.gitkeep
